@@ -1,0 +1,22 @@
+[
+  {
+    "id": "challenge-001",
+    "title": "Improve first-time category discovery",
+    "partner_type": "consumer_brand",
+    "problem_statement": "Explore how a new audience could discover and understand a product category.",
+    "audience": "Synthetic example audience; define and validate a real segment during research.",
+    "deliverables": ["research summary", "positioning hypothesis", "creative prototype"],
+    "constraints": ["Do not invent product claims", "Cite research sources", "Disclose AI assistance"],
+    "sample_only": true
+  },
+  {
+    "id": "challenge-002",
+    "title": "Make a campus service easier to navigate",
+    "partner_type": "education_or_campus_service",
+    "problem_statement": "Identify friction in a learner journey and propose a testable improvement.",
+    "audience": "Synthetic learner persona; validate assumptions with consent-based research.",
+    "deliverables": ["journey map", "priority insight", "low-fidelity prototype", "test plan"],
+    "constraints": ["Do not collect sensitive personal data", "Include accessibility considerations"],
+    "sample_only": true
+  }
+]
