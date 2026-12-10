@@ -1,0 +1,38 @@
+[
+  {
+    "id": "course-001",
+    "title": "Storytelling for Ideas",
+    "level": "introductory",
+    "duration_weeks": 4,
+    "outcomes": [
+      "structure a clear narrative",
+      "adapt a message to an audience",
+      "revise a draft using feedback"
+    ],
+    "sample_only": true
+  },
+  {
+    "id": "course-002",
+    "title": "Brand Strategy in Practice",
+    "level": "intermediate",
+    "duration_weeks": 6,
+    "outcomes": [
+      "analyse a category and audience",
+      "write a positioning hypothesis",
+      "connect strategy to a campaign concept"
+    ],
+    "sample_only": true
+  },
+  {
+    "id": "course-003",
+    "title": "Research for Product Decisions",
+    "level": "intermediate",
+    "duration_weeks": 3,
+    "outcomes": [
+      "write a research question",
+      "select an appropriate method",
+      "communicate limitations in findings"
+    ],
+    "sample_only": true
+  }
+]
